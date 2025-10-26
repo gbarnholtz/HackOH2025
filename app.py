@@ -272,3 +272,11 @@ if uploaded_file:
     if os.path.exists(bins_path):
         st.markdown("### ♻️ OSU Bin Guide")
         st.image(bins_path, use_container_width=True)
+
+    # -------------------------------
+    # OSU Recycling Guide link
+    # -------------------------------
+    st.markdown("---")  # horizontal divider
+    st.markdown(
+        "🔗 **If you are unsure, please check the [OSU Recycle Guide](https://fod.osu.edu/sites/default/files/what_to_recycle_1.pdf)!**"
+    )
